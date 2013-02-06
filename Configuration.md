@@ -14,16 +14,15 @@ A Minecraft/Bukkit plugin made by triarry
 
 The following is the configuration of my plugin, in-depth.
 
-`// Whether or to display 
-death-message: true
-keep-inventory: true
-keep-xp: true
-my-pet-enabled: true
-// Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
-xp-to-remove: 0
-vault:
-    // Vault is required if you enable this.
-    enabled: true
-    // Percentage of money to steal from a player on kill. Must be between 0 and 100. 2 by default.
-    money-to-steal: 2
-`
+> // Whether or to display 
+> death-message: true
+> keep-inventory: true
+> keep-xp: true
+> my-pet-enabled: true
+> // Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
+> xp-to-remove: 0
+> vault:
+>     // Vault is required if you enable this.
+>     enabled: true
+>     // Percentage of money to steal from a player on kill. Must be between 0 and 100. 2 by default.
+>     money-to-steal: 2
