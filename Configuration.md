@@ -1,4 +1,5 @@
 # PvP Restore; Permissions, Configuration, and Commands
+## PvP Restore; Permissions, Configuration, and Commands
 A Minecraft/Bukkit plugin made by triarry
 
 [triarry's GitHub](https://github.com/triarry/PvPRestore)
@@ -14,34 +15,43 @@ A Minecraft/Bukkit plugin made by triarry
 
 The following is the configuration of my plugin, in-depth.
 
-> // Whether or not to display death messages when the player dies
+
+`// Whether or not to display death messages when the player dies`
  
-> death-message: true
+`death-message: true`
 
-> // Whether or not a player can keep their inventory when they die
+`// Whether or not a player can keep their inventory when they die`
 
-> keep-inventory: true
+`keep-inventory: true`
 
-> // Whether a not a player can keep (some) of their xp when they die. 
+`// Whether a not a player can keep (some) of their xp when they die.`
 
-> keep-xp: true
+`keep-xp: true`
 
-> // Whether or not you would like MyPet enabled
+`// Whether or not you would like MyPet enabled`
 
-> my-pet-enabled: true
+`my-pet-enabled: true`
 
-> // Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
+`// Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.`
 
-> xp-to-remove: 0
+`xp-to-remove: 0`
 
-> vault:
 
->     // Enable this if you have Vault running on your server and you'd like to use the money steal portion
+`// Below is the configuration for Vault, on economy servers. `
 
->     // of my plugin
 
->     enabled: true
+`vault:`
 
->     // Percentage of money to steal from a player on kill. Must be between 0 and 100. 2 by default.
+`// Enable this if you have Vault running on your server and you'd like to use the money steal portion`
 
->     money-to-steal: 2
+`enabled: true`
+
+`// Percentage of money to steal from a player on kill. Must be between 0 and 100. 2 by default.`
+
+`money-to-steal: 2`
+
+## Commands
+
+Currently, there is only one command:
+
+* /pvprestore - Show information about the plugin. Requires the permission pvprestore.info
