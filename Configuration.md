@@ -1,1 +1,28 @@
-Test
+# PvP Restore; Permissions, Configuration, and Commands
+A Minecraft/Bukkit plugin made by triarry
+
+[triarry's GitHub](https://github.com/triarry/PvPRestore)
+
+## Permissions:
+
+pvprestore.info: Allows players to type /pvprestore
+pvprestore.keep: Allows players to gain full access to the mod and keep their xp and inventory on death
+pvprestore.keep.xp: Allows a player to only keep their XP
+pvprestore.keep.inventory: Allows a player to only keep their inventory
+
+## Configuration
+
+The following is the configuration of my plugin, in-depth.
+
+// Whether or to display 
+death-message: true
+keep-inventory: true
+keep-xp: true
+my-pet-enabled: true
+# Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
+xp-to-remove: 0
+vault:
+    # Vault is required if you enable this.
+    enabled: true
+    # Percentage of money to steal from a player on kill. Must be between 0 and 100. 2 by default.
+    money-to-steal: 2
