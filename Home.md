@@ -1,1 +1,1 @@
-Welcome to the PvPRestore wiki!
+## https://github.com/triarry/PvPRestore/wiki/Configuration
