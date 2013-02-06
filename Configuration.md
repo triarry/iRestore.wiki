@@ -14,7 +14,7 @@ A Minecraft/Bukkit plugin made by triarry
 
 The following is the configuration of my plugin, in-depth.
 
-// Whether or to display 
+`// Whether or to display 
 death-message: true
 keep-inventory: true
 keep-xp: true
@@ -26,3 +26,4 @@ vault:
     enabled: true
     // Percentage of money to steal from a player on kill. Must be between 0 and 100. 2 by default.
     money-to-steal: 2
+`
