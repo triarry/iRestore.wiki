@@ -14,15 +14,32 @@ A Minecraft/Bukkit plugin made by triarry
 
 The following is the configuration of my plugin, in-depth.
 
-> // Whether or to display 
+> // Whether or not to display death messages when the player dies
+ 
 > death-message: true
+
+> // Whether or not a player can keep their inventory when they die
+
 > keep-inventory: true
+
+> // Whether a not a player can keep (some) of their xp when they die. 
+
 > keep-xp: true
+
+> // Whether or not you would like MyPet enabled
+
 > my-pet-enabled: true
+
 > // Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
+
 > xp-to-remove: 0
+
 > vault:
->     // Vault is required if you enable this.
+
+>     // Enable this if you have Vault running on your server and you'd like to use the money steal portion  >     // of my plugin
+
 >     enabled: true
+
 >     // Percentage of money to steal from a player on kill. Must be between 0 and 100. 2 by default.
+
 >     money-to-steal: 2
