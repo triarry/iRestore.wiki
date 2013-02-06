@@ -36,7 +36,9 @@ The following is the configuration of my plugin, in-depth.
 
 > vault:
 
->     // Enable this if you have Vault running on your server and you'd like to use the money steal portion  >     // of my plugin
+>     // Enable this if you have Vault running on your server and you'd like to use the money steal portion
+
+>     // of my plugin
 
 >     enabled: true
 
