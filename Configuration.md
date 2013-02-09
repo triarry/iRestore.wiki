@@ -6,10 +6,15 @@ A Minecraft/Bukkit plugin made by triarry
 
 ## Permissions:
 
+* **pvprestore.participate: Required for players to actively participate in features of the plugin.**
+* pvprestore.update: Tells the player if an update is available.
 * pvprestore.info: Allows players to type /pvprestore
 * pvprestore.keep: Allows players to gain full access to the mod and keep their xp and inventory on death
 * pvprestore.keep.xp: Allows a player to only keep their XP
-* pvprestore.keep.inventory: Allows a player to only keep their inventory
+* pvprestore.keep.inventory: Allows a player to only keep their inventory.
+* pvprestore.blacklist.drop: Forces a player to drop the items described in the items section of the config
+* pvprestore.whitelist.drop: Forces a player to keep the items described in the items section of the config
+
 
 ## Configuration
 
@@ -23,6 +28,12 @@ keep-inventory: true
 keep-xp: true
 // Whether or not you would like MyPet enabled
 my-pet-enabled: true
+// Whether or not you would like your server to check for updates
+check-for-updates: true
+// Other events that can be triggered as a "PvP" event.
+other-events:
+    // Make TNT a PvP Event
+    tnt: true
 // Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
 xp-to-remove: 0
 vault:
@@ -30,6 +41,19 @@ vault:
     enabled: true
     // Percentage of money to steal from a player on kill. Must be between 0 and 100. 2 by default.
     money-to-steal: 2
+// DO NOT HAVE THESE BOTH ENABLED AT THE SAME TIME. ERRORS *WILL* OCCUR.
+blacklist:
+    enabled: true
+    // The items you'd like the players to drop on PvP death.
+    items:
+    - 266
+    - 298
+whitelist:
+    enabled: false
+    // The items you'd like the players to keep on PvP death.
+    items:
+    - 299
+    - 300
 </code></pre>
 
 ## Commands
