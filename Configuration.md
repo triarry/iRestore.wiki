@@ -41,8 +41,14 @@ my-pet-enabled: true
 check-for-updates: true
 // Other events that can be triggered as a "PvP" event.
 other-events:
-    // Make TNT a PvP Event
     tnt: true
+    fire: true
+    void: true
+    lava: true
+    cactus: true
+    drowning: true
+    starvation: true
+    suffocation: true
 // Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
 xp-to-remove: 0
 vault:
