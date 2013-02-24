@@ -14,7 +14,16 @@ A Minecraft/Bukkit plugin made by triarry
 * pvprestore.keep.inventory: Allows a player to only keep their inventory.
 * pvprestore.blacklist.drop: Forces a player to drop the items described in the items section of the config
 * pvprestore.whitelist.drop: Forces a player to keep the items described in the items section of the config
-
+* pvprestore.money.steal: 
+* pvprestore.money.exempt:
+* pvprestore.events.tnt: Allows a player's inventory to be saved by a TNT death
+* pvprestore.events.fire: Allows a player's inventory to be saved by a fire death
+* pvprestore.events.void: Allows a player's inventory to be saved by a void death
+* pvprestore.events.lava: Allows a player's inventory to be saved by a lava death
+* pvprestore.events.cactus: Allows a player's inventory to be saved by a cactus death
+* pvprestore.events.drowning: Allows a player's inventory to be saved by drowning
+* pvprestore.events.starvation: Allows a player's inventory to be saved by starving
+* pvprestore.events.suffocation: Allows a player's inventory to be saved by suffocating
 
 ## Configuration
 
