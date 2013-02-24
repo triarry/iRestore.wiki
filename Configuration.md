@@ -14,8 +14,8 @@ A Minecraft/Bukkit plugin made by triarry
 * pvprestore.keep.inventory: Allows a player to only keep their inventory.
 * pvprestore.blacklist.drop: Forces a player to drop the items described in the items section of the config
 * pvprestore.whitelist.drop: Forces a player to keep the items described in the items section of the config
-* pvprestore.money.steal: 
-* pvprestore.money.exempt:
+* pvprestore.money.steal: Allows a player to steal another players money
+* pvprestore.money.exempt: Overrides another player's ability to steal your money
 * pvprestore.events.tnt: Allows a player's inventory to be saved by a TNT death
 * pvprestore.events.fire: Allows a player's inventory to be saved by a fire death
 * pvprestore.events.void: Allows a player's inventory to be saved by a void death
