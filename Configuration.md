@@ -72,4 +72,4 @@ whitelist:
 
 Currently, there is only one command:
 
-* /pvprestore - Show information about the plugin. Requires the permission pvprestore.info
+* /pvprestore - Show information about the plugin.
