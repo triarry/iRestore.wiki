@@ -1,4 +1,3 @@
-# PvP Restore; Permissions, Configuration, and Commands
 ## PvP Restore; Permissions, Configuration, and Commands
 A Minecraft/Bukkit plugin made by triarry
 
