@@ -1,26 +1,26 @@
-## PvP Restore; Permissions, Configuration, and Commands
+## iRestore; Permissions, Configuration, and Commands
 A Minecraft/Bukkit plugin made by triarry
 
-[triarry's GitHub](https://github.com/triarry/PvPRestore)
+[triarry's GitHub](https://github.com/triarry/irestore)
 
 ## Permissions:
 
-* **pvprestore.participate: Required for players to actively participate in features of the plugin.**
-* pvprestore.update: Tells the player if an update is available.
-* pvprestore.info: Allows players to type /pvprestore
-* pvprestore.keep: Allows players to gain full access to the mod and keep their xp and inventory on death
-* pvprestore.keep.xp: Allows a player to only keep their XP
-* pvprestore.keep.inventory: Allows a player to only keep their inventory.
-* pvprestore.money.steal: Allows a player to steal another players money
-* pvprestore.money.exempt: Overrides another player's ability to steal your money
-* pvprestore.events.tnt: Allows a player's inventory to be saved by a TNT death
-* pvprestore.events.fire: Allows a player's inventory to be saved by a fire death
-* pvprestore.events.void: Allows a player's inventory to be saved by a void death
-* pvprestore.events.lava: Allows a player's inventory to be saved by a lava death
-* pvprestore.events.cactus: Allows a player's inventory to be saved by a cactus death
-* pvprestore.events.drowning: Allows a player's inventory to be saved by drowning
-* pvprestore.events.starvation: Allows a player's inventory to be saved by starving
-* pvprestore.events.suffocation: Allows a player's inventory to be saved by suffocating
+* **irestore.participate: Required for players to actively participate in features of the plugin.**
+* irestore.update: Tells the player if an update is available.
+* irestore.info: Allows players to type /irestore
+* irestore.keep: Allows players to gain full access to the mod and keep their xp and inventory on death
+* irestore.keep.xp: Allows a player to only keep their XP
+* irestore.keep.inventory: Allows a player to only keep their inventory.
+* irestore.money.steal: Allows a player to steal another players money
+* irestore.money.exempt: Overrides another player's ability to steal your money
+* irestore.events.tnt: Allows a player's inventory to be saved by a TNT death
+* irestore.events.fire: Allows a player's inventory to be saved by a fire death
+* irestore.events.void: Allows a player's inventory to be saved by a void death
+* irestore.events.lava: Allows a player's inventory to be saved by a lava death
+* irestore.events.cactus: Allows a player's inventory to be saved by a cactus death
+* irestore.events.drowning: Allows a player's inventory to be saved by drowning
+* irestore.events.starvation: Allows a player's inventory to be saved by starving
+* irestore.events.suffocation: Allows a player's inventory to be saved by suffocating
 
 ## Configuration
 
@@ -72,4 +72,4 @@ whitelist:
 
 Currently, there is only one command:
 
-* /pvprestore - Show information about the plugin.
+* /irestore - Show information about the plugin.
