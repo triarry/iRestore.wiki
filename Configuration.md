@@ -14,6 +14,7 @@ A Minecraft/Bukkit plugin made by triarry
 * irestore.keep.inventory: Allows a player to only keep their inventory.
 * irestore.money.steal: Allows a player to steal another players money
 * irestore.money.exempt: Overrides another player's ability to steal your money
+Events:
 * irestore.events.tnt: Allows a player's inventory to be saved by a TNT death
 * irestore.events.fire: Allows a player's inventory to be saved by a fire death
 * irestore.events.void: Allows a player's inventory to be saved by a void death
