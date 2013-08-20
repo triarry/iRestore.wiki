@@ -21,6 +21,7 @@ A Minecraft/Bukkit plugin made by triarry
 * irestore.events.drowning: Allows a player's inventory to be saved by drowning
 * irestore.events.starvation: Allows a player's inventory to be saved by starving
 * irestore.events.suffocation: Allows a player's inventory to be saved by suffocating
+* irestore.events.falling: Allows a player's inventory to be saved by falling damage
 
 ## Configuration
 
