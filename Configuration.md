@@ -33,19 +33,20 @@ keep-inventory: true
 // Whether a not a player can keep (some) of their xp when they die.
 keep-xp: true
 // Whether or not you would like MyPet enabled
-my-pet-enabled: true
+my-pet-enabled: false
 // Whether or not you would like your server to check for updates
 check-for-updates: true
 // Other events that can be triggered as a "PvP" event.
 other-events:
-    tnt: true
-    fire: true
-    void: true
-    lava: true
-    cactus: true
-    drowning: true
-    starvation: true
-    suffocation: true
+    tnt: false
+    fire: false
+    void: false
+    lava: false
+    cactus: false
+    drowning: false
+    starvation: false
+    suffocation: false
+    falling: false
 // Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
 xp-to-remove: 0
 vault:
