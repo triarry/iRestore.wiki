@@ -5,9 +5,10 @@ A Minecraft/Bukkit plugin made by triarry
 
 ## Permissions:
 
+# To simplify the permissions process, give your players access to irestore.keep, irestore.money.steal, and irestore.events.* 
+
 * **irestore.participate: Required for players to actively participate in features of the plugin.**
 * irestore.update: Tells the player if an update is available.
-* irestore.info: Allows players to type /irestore
 * irestore.keep: Allows players to gain full access to the mod and keep their xp and inventory on death
 * irestore.keep.xp: Allows a player to only keep their XP
 * irestore.keep.inventory: Allows a player to only keep their inventory.
