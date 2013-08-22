@@ -66,7 +66,7 @@ Events:
 * **irestore.events.pvp.all**: Allow's a player's inventory to be saved by the following PvP related events:
 * irestore.events.pvp.bows: Also counts guns in the CrackShot plugin.
 * irestore.events.pvp.melee
-* irestore.events.pvp.mypet: Allows a player's inventory to be saved after getting killed by another player's MyPet (REQUIRED my-pet-enabled: true)
+* irestore.events.pvp.mypet: Allows a player's inventory to be saved after getting killed by another player's MyPet
 * irestore.events.pvp.potions
 * irestore.events.pvp.tamed_wolf
 * irestore.events.pvp.tnt: Allows a player's inventory to be saved after being killed by TNT (player related)
