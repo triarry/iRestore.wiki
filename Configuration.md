@@ -35,7 +35,9 @@ Events:
 * irestore.events.other.suicide
 * irestore.events.other.tnt: Allows a player's inventory to be saved after being killed by TNT (non-player related)
 * irestore.events.other.void
+
 ***
+
 * **irestore.events.mobs.all**: Allows a player's inventory to be saved after dying to any of the following mobs main attacks:
 * irestore.events.mobs.angry_wolf
 * irestore.events.mobs.baby_zombie
@@ -58,7 +60,9 @@ Events:
 * irestore.events.mobs.zombie
 * irestore.events.mobs.zombie_pigman
 * irestore.events.mobs.zombie_villager
+
 ***
+
 * **irestore.events.pvp.all**: Allow's a player's inventory to be saved by the following PvP related events:
 * irestore.events.pvp.bows: Also counts guns in the CrackShot plugin.
 * irestore.events.pvp.melee
