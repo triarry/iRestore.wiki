@@ -37,23 +37,60 @@ death-message: true
 keep-inventory: true
 // Whether a not a player can keep (some) of their xp when they die.
 keep-xp: true
+// Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
+xp-to-remove: 0
 // Whether or not you would like MyPet enabled
 my-pet-enabled: false
 // Whether or not you would like your server to check for updates
 check-for-updates: true
-// Other events that can be triggered as a "PvP" event.
-other-events:
-    tnt: false
-    fire: false
-    void: false
-    lava: false
-    cactus: false
-    drowning: false
-    starvation: false
-    suffocation: false
-    falling: false
-// Percentage of XP to remove. Must be between 0 and 99. 0 by default, to remove 0% of XP.
-xp-to-remove: 0
+// All the events that iRestore can take care of. PvP events are enabled by default.
+events:
+    other:
+        all: false
+        anvil: false
+        cactus: false
+        drowning: false
+        enderpearl: false
+        falling: false
+        fire: false
+        lava: false
+        lightning: false
+        starvation: false
+        suffocation: false
+        suicide: false
+        tnt: false
+        void: false
+    mobs:
+        all: false
+        angry_wolf: false
+        baby_zombie: false
+        blaze: false
+        cave_spider: false
+        creeper: false
+        enderdragon: false
+        enderman: false
+        ghast: false
+        giant: false
+        iron_golem: false
+        magma_cube: false
+        silverfish: false
+        skeleton: false
+        slime: false
+        spider: false
+        witch: false
+        wither: false
+        wither_skeleton: false
+        zombie: false
+        zombie_pigman: false
+        zombie_villager: false
+    pvp:
+        all: true
+        bows: false
+        melee: false
+        potions: false
+        tamed_wolf: false
+        thorns: false
+        tnt: false
 vault:
     // Enable this if you have Vault running on your server and you'd like to use the money steal portion
     enabled: true
@@ -72,6 +109,11 @@ whitelist:
     items:
     - 299
     - 300
+percentage-drop:
+    enabled: false
+    // The percentage of the player's items to be dropped when iRestore is activated. Only works if
+    // enabled.
+    percentage: 50
 </code></pre>
 
 ## Commands
