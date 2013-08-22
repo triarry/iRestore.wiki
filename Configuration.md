@@ -20,37 +20,51 @@ Main Permissions:
 
 Events:
 
-* irestore.events.other.all: Allows a player's inventory to be saved after being killed by any of the following:
-* irestore.events.other.anvil: Allows a player's inventory to be saved after being killed by an anvil
-* irestore.events.other.cactus: Allows a player's inventory to be saved after being killed by a cactus
-* irestore.events.other.drowning: Allows a player's inventory to be saved after being killed via drowning
-* irestore.events.other.enderpearl: Allows a player's inventory to be saved after being killed by enderpearl falling damage
-* irestore.events.other.falling: Allows a player's inventory to be saved after being killed by falling damage
-* irestore.events.other.fire: Allows a player's inventory to be saved after being killed by fire
-* irestore.events.other.lava: Allows a player's inventory to be saved after being killed by lava
-* irestore.events.other.lightning: Allows a player's inventory to be saved after being killed by lightning
+* **irestore.events.other.all**: Allows a player's inventory to be saved after being killed by any of the following:
+* irestore.events.other.anvil
+* irestore.events.other.cactus
+* irestore.events.other.drowning
+* irestore.events.other.enderpearl
+* irestore.events.other.falling
+* irestore.events.other.fire
+* irestore.events.other.lava
+* irestore.events.other.lightning
 * irestore.events.other.magic: Allows a player's inventory to be saved after being killed by "magic" (potion effects)
-* irestore.events.other.starvation: Allows a player's inventory to be saved after being killed by starving
-* irestore.events.other.suffocation: Allows a player's inventory to be saved after being killed by suffocating
-* irestore.events.other.suicide: Allows a player's inventory to be saved after suiciding
+* irestore.events.other.starvation
+* irestore.events.other.suffocation
+* irestore.events.other.suicide
 * irestore.events.other.tnt: Allows a player's inventory to be saved after being killed by TNT (non-player related)
-* irestore.events.other.void: Allows a player's inventory to be saved after being killed by the void
+* irestore.events.other.void
 ---
-* irestore.events.other.anvil: Allows a player's inventory to be saved after being killed by an anvil
-* irestore.events.other.cactus: Allows a player's inventory to be saved after being killed by a cactus
-* irestore.events.other.drowning: Allows a player's inventory to be saved after being killed via drowning
-* irestore.events.other.enderpearl: Allows a player's inventory to be saved after being killed by enderpearl falling damage
-* irestore.events.other.falling: Allows a player's inventory to be saved after being killed by falling damage
-* irestore.events.other.fire: Allows a player's inventory to be saved after being killed by fire
-* irestore.events.other.lava: Allows a player's inventory to be saved after being killed by lava
-* irestore.events.other.lightning: Allows a player's inventory to be saved after being killed by lightning
-* irestore.events.other.magic: Allows a player's inventory to be saved after being killed by "magic" (potion effects)
-* irestore.events.other.starvation: Allows a player's inventory to be saved after being killed by starving
-* irestore.events.other.suffocation: Allows a player's inventory to be saved after being killed by suffocating
-* irestore.events.other.suicide: Allows a player's inventory to be saved after suiciding
-* irestore.events.other.tnt: Allows a player's inventory to be saved after being killed by TNT (non-player related)
-* irestore.events.other.void: Allows a player's inventory to be saved after being killed by the void
-
+* **irestore.events.mobs.all**: Allows a player's inventory to be saved after dying to any of the following mobs main attacks:
+* irestore.events.mobs.angry_wolf
+* irestore.events.mobs.baby_zombie
+* irestore.events.mobs.blaze
+* irestore.events.mobs.cave_spider
+* irestore.events.mobs.creeper
+* irestore.events.mobs.enderdragon
+* irestore.events.mobs.enderman
+* irestore.events.mobs.ghast
+* irestore.events.mobs.giant
+* irestore.events.mobs.iron_golem
+* irestore.events.mobs.magma_cube
+* irestore.events.mobs.silverfish
+* irestore.events.mobs.skeleton
+* irestore.events.mobs.slime
+* irestore.events.mobs.spider
+* irestore.events.mobs.witch
+* irestore.events.mobs.wither
+* irestore.events.mobs.wither_skeleton
+* irestore.events.mobs.zombie
+* irestore.events.mobs.zombie_pigman
+* irestore.events.mobs.zombie_villager
+---
+* **irestore.events.pvp.all**: Allow's a player's inventory to be saved by the following PvP related events:
+* irestore.events.pvp.bows: Also counts guns in the CrackShot plugin.
+* irestore.events.pvp.melee
+* irestore.events.pvp.potions
+* irestore.events.pvp.tamed_wolf
+* irestore.events.pvp.tnt: Allows a player's inventory to be saved after being killed by TNT (player related)
 
 ## Configuration
 
