@@ -5,8 +5,11 @@ A Minecraft/Bukkit plugin made by triarry
 
 ## Permissions:
 
-### To simplify the permissions process, give your players access to irestore.keep, irestore.money.steal, and irestore.events.* 
+### To simplify the permissions process, give your players access to irestore.keep, irestore.money.steal, and irestore.events.*
 
+#### Last updated for iRestore v1.5
+
+Main Permissions:
 * **irestore.participate: Required for players to actively participate in features of the plugin.**
 * irestore.update: Tells the player if an update is available.
 * irestore.keep: Allows players to gain full access to the mod and keep their xp and inventory on death
@@ -17,15 +20,22 @@ A Minecraft/Bukkit plugin made by triarry
 
 Events:
 
-* irestore.events.tnt: Allows a player's inventory to be saved by a TNT death
-* irestore.events.fire: Allows a player's inventory to be saved by a fire death
-* irestore.events.void: Allows a player's inventory to be saved by a void death
-* irestore.events.lava: Allows a player's inventory to be saved by a lava death
-* irestore.events.cactus: Allows a player's inventory to be saved by a cactus death
-* irestore.events.drowning: Allows a player's inventory to be saved by drowning
-* irestore.events.starvation: Allows a player's inventory to be saved by starving
-* irestore.events.suffocation: Allows a player's inventory to be saved by suffocating
-* irestore.events.falling: Allows a player's inventory to be saved by falling damage
+* irestore.events.other.anvil: Allows a player's inventory to be saved after being killed by an anvil
+* irestore.events.other.cactus: Allows a player's inventory to be saved after being killed by a cactus
+* irestore.events.other.drowning: Allows a player's inventory to be saved after being killed via drowning
+* irestore.events.other.enderpearl: Allows a player's inventory to be saved after being killed by enderpearl falling damage
+* irestore.events.other.falling: Allows a player's inventory to be saved after being killed by falling damage
+* irestore.events.other.fire: Allows a player's inventory to be saved after being killed by fire
+* irestore.events.other.lava: Allows a player's inventory to be saved after being killed by lava
+* irestore.events.other.lightning: Allows a player's inventory to be saved after being killed by lightning
+* irestore.events.other.magic: Allows a player's inventory to be saved after being killed by "magic" (potion effects)
+* irestore.events.other.starvation: Allows a player's inventory to be saved after being killed by starving
+* irestore.events.other.suffocation: Allows a player's inventory to be saved after being killed by suffocating
+* irestore.events.other.suicide: Allows a player's inventory to be saved after suiciding
+* irestore.events.other.tnt: Allows a player's inventory to be saved after being killed by TNT (non-player related)
+* irestore.events.other.void: Allows a player's inventory to be saved after being killed by the void
+---
+
 
 ## Configuration
 
