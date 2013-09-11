@@ -7,7 +7,7 @@ A Minecraft/Bukkit plugin made by triarry
 
 ### To simplify the permissions process, give your players access to irestore.keep, irestore.money.steal, and irestore.events.*
 
-#### Last updated for iRestore v1.5
+#### Last updated for iRestore v1.5.1
 
 Main Permissions:
 * **irestore.participate: Required for players to actively participate in features of the plugin.**
